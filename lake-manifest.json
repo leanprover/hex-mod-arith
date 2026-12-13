@@ -7,10 +7,10 @@
       "type": "git",
       "subDir": null,
       "scope": "",
-      "rev": "5ae42d0127e49eb3973ae01a5304a7adb2a9ee65",
+      "rev": "6fc6dfbc284349714fdf90f253a41bae6b305197",
       "name": "HexArith",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "v0.12.0",
+      "inputRev": "v0.13.0",
       "inherited": false,
       "configFile": "lakefile.lean"
     }
